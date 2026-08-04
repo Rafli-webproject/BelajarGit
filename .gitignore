@@ -3,7 +3,5 @@ cloneprojectgit/
 
 #Mengecualikan file (satu file)
 log.txt
-
-#Mengecualikan file (lebih dari satu)
-*.html
+index.ts
 
