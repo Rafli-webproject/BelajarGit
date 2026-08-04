@@ -5,3 +5,6 @@ cloneprojectgit/
 log.txt
 index.ts
 
+#Semua file dengan ekstensi .py
+*.py
+
